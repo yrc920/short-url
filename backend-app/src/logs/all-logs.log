@@ -1,0 +1,4 @@
+{"level":30,"time":1776406266765,"pid":23516,"hostname":"xigucomputer","0":"Executing (default): SELECT 1+1 AS result","1":{"plain":true,"raw":true,"type":"SELECT"}}
+{"level":30,"time":1776406266765,"pid":23516,"hostname":"xigucomputer","msg":"Connection has been established successfully."}
+{"level":30,"time":1776406325589,"pid":26604,"hostname":"xigucomputer","0":"Executing (default): SELECT 1+1 AS result","1":{"plain":true,"raw":true,"type":"SELECT"}}
+{"level":30,"time":1776406325589,"pid":26604,"hostname":"xigucomputer","msg":"Connection has been established successfully."}
